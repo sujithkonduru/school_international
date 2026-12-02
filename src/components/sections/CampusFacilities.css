@@ -1,0 +1,263 @@
+.campus-facilities {
+  padding-block: 112px 120px;
+  background: #fdfcf9;
+}
+
+.campus-facilities__intro {
+  max-width: 760px;
+}
+
+.campus-facilities__intro h2 {
+  margin: 14px 0 0;
+  color: var(--navy);
+  font-size: clamp(42px, 4.3vw, 56px);
+  line-height: 1.14;
+  letter-spacing: -.025em;
+}
+
+.campus-facilities__intro > p {
+  max-width: 660px;
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.campus-featured {
+  display: grid;
+  grid-template-columns: 1.12fr .88fr;
+  align-items: center;
+  gap: clamp(52px, 8vw, 108px);
+  margin-top: 55px;
+}
+
+.campus-featured__image {
+  overflow: hidden;
+  aspect-ratio: 1.38;
+  background: #e8e7e1;
+}
+
+.campus-featured__image img,
+.campus-facility__image img,
+.campus-outdoors__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .55s cubic-bezier(.2, .7, .2, 1);
+}
+
+.campus-featured__image:hover img,
+.campus-facility:hover .campus-facility__image img,
+.campus-outdoors__image:hover img {
+  transform: scale(1.025);
+}
+
+.campus-featured__copy {
+  max-width: 460px;
+}
+
+.campus-facility__label {
+  color: var(--gold-dark);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.campus-featured__copy h3,
+.campus-outdoors__copy h3 {
+  margin: 13px 0 0;
+  color: var(--navy);
+  font-family: var(--serif);
+  font-size: clamp(35px, 3.5vw, 46px);
+  font-weight: 500;
+  line-height: 1.18;
+  letter-spacing: -.02em;
+}
+
+.campus-featured__copy p,
+.campus-outdoors__copy p {
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.campus-facilities__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 23px;
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.campus-facilities__link svg {
+  color: var(--gold-dark);
+  transition: transform .2s ease;
+}
+
+.campus-facilities__link:hover svg {
+  transform: translateX(4px);
+}
+
+.campus-facility-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 50px 38px;
+  margin-top: 94px;
+}
+
+.campus-facility {
+  padding-top: 20px;
+  border-top: 1px solid #e6e2d9;
+}
+
+.campus-facility__image {
+  overflow: hidden;
+  aspect-ratio: 1.55;
+  background: #e8e7e1;
+}
+
+.campus-facility__copy {
+  padding-top: 17px;
+}
+
+.campus-facility__copy h3 {
+  margin: 8px 0 0;
+  color: var(--navy);
+  font-family: var(--serif);
+  font-size: 27px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.campus-facility__copy p {
+  max-width: 500px;
+  margin: 9px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.campus-outdoors {
+  display: grid;
+  grid-template-columns: .82fr 1.18fr;
+  align-items: center;
+  gap: clamp(48px, 8vw, 104px);
+  margin-top: 92px;
+  padding-top: 38px;
+  border-top: 1px solid #e6e2d9;
+}
+
+.campus-outdoors__copy {
+  max-width: 440px;
+}
+
+.campus-outdoors__copy h3 {
+  font-size: clamp(34px, 3.3vw, 43px);
+}
+
+.campus-outdoors__image {
+  overflow: hidden;
+  aspect-ratio: 1.5;
+  background: #e8e7e1;
+}
+
+@media (max-width: 960px) {
+  .campus-facilities {
+    padding-block: 90px;
+  }
+
+  .campus-featured {
+    grid-template-columns: 1fr 1fr;
+    gap: 38px;
+  }
+
+  .campus-featured__copy h3 {
+    font-size: 38px;
+  }
+
+  .campus-facility-grid {
+    gap: 38px 26px;
+    margin-top: 76px;
+  }
+
+  .campus-facility__copy h3 {
+    font-size: 24px;
+  }
+
+  .campus-outdoors {
+    grid-template-columns: 1fr 1.1fr;
+    gap: 34px;
+    margin-top: 76px;
+  }
+}
+
+@media (max-width: 600px) {
+  .campus-facilities {
+    padding-block: 72px;
+  }
+
+  .campus-facilities__intro h2 {
+    font-size: 39px;
+  }
+
+  .campus-facilities__intro > p {
+    margin-top: 14px;
+    font-size: 15px;
+  }
+
+  .campus-featured {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin-top: 34px;
+  }
+
+  .campus-featured__image {
+    aspect-ratio: 1.25;
+  }
+
+  .campus-featured__copy h3 {
+    font-size: 35px;
+  }
+
+  .campus-featured__copy p,
+  .campus-outdoors__copy p {
+    margin-top: 13px;
+    font-size: 15px;
+  }
+
+  .campus-facility-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 62px;
+  }
+
+  .campus-facility {
+    padding-top: 16px;
+  }
+
+  .campus-facility__image {
+    aspect-ratio: 1.38;
+  }
+
+  .campus-facility__copy h3 {
+    font-size: 25px;
+  }
+
+  .campus-outdoors {
+    grid-template-columns: 1fr;
+    gap: 23px;
+    margin-top: 62px;
+    padding-top: 25px;
+  }
+
+  .campus-outdoors__image {
+    aspect-ratio: 1.3;
+  }
+
+  .campus-outdoors__copy h3 {
+    font-size: 35px;
+  }
+}

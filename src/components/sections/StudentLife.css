@@ -1,0 +1,279 @@
+.student-life {
+  padding-block: 112px 120px;
+  background: #fdfcf9;
+}
+
+.student-life__intro {
+  max-width: 760px;
+}
+
+.student-life__intro h2 {
+  margin: 14px 0 0;
+  color: var(--navy);
+  font-size: clamp(42px, 4.3vw, 56px);
+  line-height: 1.14;
+  letter-spacing: -.025em;
+}
+
+.student-life__intro > p {
+  max-width: 660px;
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.student-life-feature {
+  display: grid;
+  grid-template-columns: 1.12fr .88fr;
+  align-items: center;
+  gap: clamp(52px, 8vw, 108px);
+  margin-top: 55px;
+}
+
+.student-life-feature__image {
+  overflow: hidden;
+  aspect-ratio: 1.38;
+  background: #e8e7e1;
+}
+
+.student-life-feature__image img,
+.student-life-activity__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .55s cubic-bezier(.2, .7, .2, 1);
+}
+
+.student-life-feature__image:hover img,
+.student-life-activity:hover .student-life-activity__image img {
+  transform: scale(1.025);
+}
+
+.student-life-feature__copy {
+  max-width: 470px;
+}
+
+.student-life-feature__copy h3 {
+  margin: 14px 0 0;
+  color: var(--navy);
+  font-family: var(--serif);
+  font-size: clamp(36px, 3.5vw, 46px);
+  font-weight: 500;
+  line-height: 1.18;
+  letter-spacing: -.02em;
+}
+
+.student-life-feature__copy p {
+  margin: 17px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.student-life__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 23px;
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.student-life__link svg {
+  color: var(--gold-dark);
+  transition: transform .2s ease;
+}
+
+.student-life__link:hover svg {
+  transform: translateX(4px);
+}
+
+.student-life__activities {
+  margin-top: 98px;
+  padding-top: 30px;
+  border-top: 1px solid #e6e2d9;
+}
+
+.student-life__activities-heading h3 {
+  margin: 12px 0 0;
+  color: var(--navy);
+  font-family: var(--serif);
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+}
+
+.student-life__list {
+  display: grid;
+  margin-top: 25px;
+}
+
+.student-life-activity {
+  display: grid;
+  grid-template-columns: 1.02fr .98fr;
+  align-items: center;
+  gap: clamp(48px, 8vw, 104px);
+  padding-block: 38px;
+  border-top: 1px solid #e6e2d9;
+}
+
+.student-life-activity:nth-child(even) {
+  grid-template-columns: .98fr 1.02fr;
+}
+
+.student-life-activity:nth-child(even) .student-life-activity__image {
+  order: 2;
+}
+
+.student-life-activity__image {
+  overflow: hidden;
+  aspect-ratio: 1.38;
+  background: #e8e7e1;
+}
+
+.student-life-activity__copy {
+  position: relative;
+  max-width: 455px;
+  padding-block: 15px;
+}
+
+.student-life-activity__number {
+  color: var(--gold-dark);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.student-life-activity__icon {
+  display: inline-flex;
+  margin-left: 12px;
+  color: var(--gold-dark);
+  vertical-align: middle;
+}
+
+.student-life-activity__copy h4 {
+  margin: 12px 0 0;
+  color: var(--navy);
+  font-family: var(--serif);
+  font-size: clamp(30px, 3vw, 38px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+}
+
+.student-life-activity__copy p {
+  max-width: 425px;
+  margin: 13px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+@media (max-width: 960px) {
+  .student-life {
+    padding-block: 90px;
+  }
+
+  .student-life-feature {
+    grid-template-columns: 1fr 1fr;
+    gap: 38px;
+  }
+
+  .student-life-feature__copy h3 {
+    font-size: 38px;
+  }
+
+  .student-life__activities {
+    margin-top: 76px;
+  }
+
+  .student-life-activity,
+  .student-life-activity:nth-child(even) {
+    grid-template-columns: 1fr 1fr;
+    gap: 34px;
+    padding-block: 30px;
+  }
+
+  .student-life-activity__copy h4 {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .student-life {
+    padding-block: 72px;
+  }
+
+  .student-life__intro h2 {
+    font-size: 39px;
+  }
+
+  .student-life__intro > p {
+    margin-top: 14px;
+    font-size: 15px;
+  }
+
+  .student-life-feature {
+    grid-template-columns: 1fr;
+    gap: 23px;
+    margin-top: 34px;
+  }
+
+  .student-life-feature__image {
+    aspect-ratio: 1.25;
+  }
+
+  .student-life-feature__copy h3 {
+    font-size: 35px;
+  }
+
+  .student-life-feature__copy p {
+    margin-top: 13px;
+    font-size: 15px;
+  }
+
+  .student-life__activities {
+    margin-top: 62px;
+    padding-top: 24px;
+  }
+
+  .student-life__activities-heading h3 {
+    font-size: 30px;
+  }
+
+  .student-life__list {
+    margin-top: 20px;
+  }
+
+  .student-life-activity,
+  .student-life-activity:nth-child(even) {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding-block: 23px;
+  }
+
+  .student-life-activity:nth-child(even) .student-life-activity__image {
+    order: 0;
+  }
+
+  .student-life-activity__image {
+    aspect-ratio: 1.35;
+  }
+
+  .student-life-activity__copy {
+    padding-block: 16px 3px;
+  }
+
+  .student-life-activity__copy h4 {
+    margin-top: 8px;
+    font-size: 31px;
+  }
+
+  .student-life-activity__copy p {
+    margin-top: 9px;
+    font-size: 15px;
+  }
+}

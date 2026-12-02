@@ -1,0 +1,171 @@
+/* Public website */
+#root .site-header .nav-link {
+  font-size: clamp(15px, 1.05vw, 17px);
+}
+
+#root .nav-dropdown a,
+#root .nav-apply,
+#root .button,
+#root .text-link {
+  font-size: clamp(15px, 1.05vw, 17px);
+}
+
+#root .hero-copy h1 {
+  font-size: clamp(50px, 5vw, 60px);
+}
+
+.public-site main h2 {
+  font-size: clamp(36px, 3.4vw, 44px);
+}
+
+.public-site main h3 {
+  font-size: clamp(21px, 1.9vw, 26px);
+}
+
+.public-site main p {
+  font-size: clamp(16px, 1.25vw, 18px);
+}
+
+.public-site .hero-copy > p {
+  font-size: clamp(17px, 1.3vw, 19px);
+}
+
+.public-site .eyebrow,
+.public-site .hero-eyebrow,
+.public-site .hero-bottom,
+.public-site .hero-index,
+.public-site .footer-legal-notice,
+.public-site .utility-bar {
+  font-size: 14px;
+}
+
+.public-site .footer-column > a,
+.public-site .footer-contact p,
+.public-site .footer-contact > a,
+.public-site .footer-brand > p,
+.public-site .footer-bottom,
+.public-site .footer-legal-notice p {
+  font-size: 15px;
+}
+
+/* Admin dashboard and all management modules */
+.admin-app {
+  font-size: 15px;
+}
+
+.admin-app .admin-sidebar__link {
+  font-size: 15px;
+}
+
+.admin-app .admin-sidebar__caption,
+.admin-app .admin-sidebar__footer,
+.admin-app .admin-brand small {
+  font-size: 13px;
+}
+
+.admin-app .admin-topbar__heading h1 {
+  font-size: 19px;
+}
+
+.admin-app .admin-breadcrumb {
+  font-size: 13px;
+}
+
+.admin-app .admin-page-heading h2 {
+  font-size: clamp(29px, 2.4vw, 32px);
+}
+
+.admin-app .admin-page-heading p,
+.admin-app .admin-panel__header p,
+.admin-app .admin-metric-card__bottom small {
+  font-size: 14px;
+}
+
+.admin-app .admin-page-heading .admin-eyebrow {
+  font-size: 13px;
+}
+
+.admin-app .admin-panel__header h3 {
+  font-size: clamp(21px, 1.7vw, 23px);
+}
+
+.admin-app .admin-metric-card__top > span:first-child {
+  font-size: 15px;
+}
+
+.admin-app .admin-metric-card__value {
+  font-size: clamp(27px, 2.4vw, 32px);
+}
+
+.admin-app .admin-metric-card__bottom > span {
+  font-size: 14px;
+}
+
+.admin-app button,
+.admin-app input,
+.admin-app select,
+.admin-app textarea {
+  font-family: 'DM Sans', sans-serif;
+}
+
+.admin-app button {
+  font-size: 14px;
+}
+
+.admin-app input,
+.admin-app select,
+.admin-app textarea {
+  font-size: 15px;
+}
+
+.admin-app label,
+.admin-app .admin-table th,
+.admin-app .admin-table td,
+.admin-app table th,
+.admin-app table td {
+  font-size: 14px;
+}
+
+.admin-app .admin-table th,
+.admin-app table th {
+  font-weight: 600;
+}
+
+@media (max-width: 960px) {
+  #root .hero-copy h1 {
+    font-size: clamp(46px, 7vw, 58px);
+  }
+}
+
+@media (max-width: 600px) {
+  .public-site main h2 {
+    font-size: clamp(32px, 9vw, 38px);
+  }
+
+  .public-site main h3 {
+    font-size: 21px;
+  }
+
+  .public-site main p {
+    font-size: 16px;
+  }
+
+  #root .site-header .nav-link,
+  #root .nav-dropdown a {
+    font-size: 16px;
+  }
+
+  .admin-app .admin-page-heading h2 {
+    font-size: clamp(27px, 7.5vw, 30px);
+  }
+
+  .admin-app .admin-metric-card__value {
+    font-size: clamp(24px, 6.8vw, 28px);
+  }
+}
+
+@media print {
+  #root {
+    overflow: visible;
+  }
+}
