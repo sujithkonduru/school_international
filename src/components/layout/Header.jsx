@@ -5,33 +5,33 @@ const navigation = [
   {
     label: 'Our School',
     links: [
-      ['Our story', '/about'],
-      ['About us', '/about'],
-      ['Our values', '/about'],
+      ['Our Story', '/about'],
+      ['Mission & Values', '/about#mission'],
+      ['Honor Code', '/about#honor'],
     ],
   },
   {
     label: 'Academics',
     links: [
-      ['Academic Excellence', '/academics'],
-      ['School Divisions', '/academics'],
-      ['Facilities', '/academics'],
+      ['Academic Programs', '/academics'],
+      ['School Divisions', '/academics#divisions'],
+      ['Campus Facilities', '/academics#facilities'],
     ],
   },
   {
     label: 'Student Life',
     links: [
-      ['Arts & culture', '/arts'],
-      ['Sports & athletics', '/athletics'],
+      ['Arts & Culture', '/arts'],
+      ['Sports & Athletics', '/athletics'],
       ['News & Events', '/news-events'],
     ],
   },
   {
     label: 'Admissions',
     links: [
-      ['How to apply', '/admissions'],
-      ['Book a visit', '/admissions'],
-      ['Financial Aid', '/admissions'],
+      ['How to Apply', '/admissions'],
+      ['Book a Visit', '/admissions#visit'],
+      ['Financial Aid', '/admissions#aid'],
     ],
   },
 ]
@@ -96,7 +96,7 @@ export function Header() {
               </div>
             </div>
           ))}
-          <a className="nav-link nav-plain" href="#contact" onClick={closeMenus}>Contact</a>
+          <a className="nav-link nav-plain" href="/contact" onClick={closeMenus}>Contact</a>
           <a className="button button--gold nav-apply" href="/admissions" onClick={closeMenus}>Apply now <ArrowUpRight size={15} /></a>
         </nav>
       </div>

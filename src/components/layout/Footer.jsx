@@ -5,22 +5,22 @@ const footerLinkGroups = [
   {
     title: 'Quick Links',
     links: [
-      ['Our School', '#our-school'],
-      ['Academics', '#academics'],
-      ['Student Life', '#student-life'],
-      ['Campus', '#campus'],
-      ['Admissions', '#admissions'],
-      ['News & Events', '#news'],
-      ['Contact', '#contact'],
+      ['Our School', '/about'],
+      ['Academics', '/academics'],
+      ['Arts & Culture', '/arts'],
+      ['Athletics', '/athletics'],
+      ['Admissions', '/admissions'],
+      ['News & Events', '/news-events'],
+      ['Contact', '/contact'],
     ],
   },
   {
     title: 'Useful Information',
     links: [
-      ['Admissions Enquiry', '#contact-form'],
-      ['Academic Programs', '#academics'],
-      ['School Calendar', '#latest-updates'],
-      ['Parent Information', '#admissions'],
+      ['Admissions Enquiry', '/admissions'],
+      ['Academic Programs', '/academics'],
+      ['School Calendar', '/news-events'],
+      ['Book a Visit', '/admissions#visit'],
     ],
   },
 ]
@@ -30,7 +30,7 @@ export function Footer() {
     <footer className="site-footer" id="site-footer">
       <div className="footer-main">
         <div className="footer-brand">
-          <a className="brand" href="#top" aria-label="Horizon International School home">
+          <a className="brand" href="/" aria-label="Horizon International School home">
             <span className="brand-mark" aria-hidden="true"><span>H</span></span>
             <span className="brand-name">Horizon<span>International School</span></span>
           </a>

@@ -1,0 +1,90 @@
+/* Stat Counter Component */
+
+.stat-counter {
+  text-align: center;
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-base);
+}
+
+.stat-counter:hover {
+  transform: translateY(-4px);
+}
+
+.stat-counter-number {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.25rem;
+  margin-bottom: var(--space-md);
+}
+
+.stat-counter-prefix {
+  font-size: 1.5rem;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.stat-counter-value {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  background: var(--gradient-gold);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-family: var(--font-serif);
+  letter-spacing: var(--tracking-tight);
+}
+
+.stat-counter-suffix {
+  font-size: 1.5rem;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.stat-counter-label {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--gray-600);
+  letter-spacing: 0.5px;
+  line-height: var(--leading-relaxed);
+  margin: 0;
+}
+
+/* Variants */
+.stat-counter.variant-gold {
+  background-color: var(--gold-lighter);
+}
+
+.stat-counter.variant-blue {
+  background-color: rgba(59, 130, 246, 0.1);
+}
+
+.stat-counter.variant-blue .stat-counter-value {
+  background: linear-gradient(135deg, var(--accent-blue), var(--accent-blue-dark));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.stat-counter.variant-green {
+  background-color: rgba(16, 185, 129, 0.1);
+}
+
+.stat-counter.variant-green .stat-counter-value {
+  background: linear-gradient(135deg, var(--accent-green), var(--accent-green-dark));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .stat-counter {
+    padding: var(--space-md);
+  }
+
+  .stat-counter-value {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+  }
+}
